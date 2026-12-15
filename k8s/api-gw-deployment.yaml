@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: exam-image
+          image: exam-image:latest
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
